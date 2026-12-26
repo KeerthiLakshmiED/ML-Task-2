@@ -1,8 +1,11 @@
 **📊 Customer Churn Prediction using Logistic Regression**
+
 **🚀 Project Overview**
 This project uses machine learning to predict whether a telecommunications customer is likely to leave (churn) the service. It uses the Telco Customer Churn dataset and a Logistic Regression classification model.
+
 **🎯 Objective**
 To build a binary classification model that predicts customer churn (Yes or No) using selected customer account and service-related features.
+
 **📁 Dataset**
 The notebook reads a CSV file containing Telco customer information.
 
