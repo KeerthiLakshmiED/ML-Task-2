@@ -1,16 +1,16 @@
-📊 Customer Churn Prediction using Logistic Regression
-🚀 Project Overview
+**📊 Customer Churn Prediction using Logistic Regression**
+**🚀 Project Overview**
 This project uses machine learning to predict whether a telecommunications customer is likely to leave (churn) the service. It uses the Telco Customer Churn dataset and a Logistic Regression classification model.
-🎯 Objective
+**🎯 Objective**
 To build a binary classification model that predicts customer churn (Yes or No) using selected customer account and service-related features.
-📁 Dataset
+**📁 Dataset**
 The notebook reads a CSV file containing Telco customer information.
 
-Expected dataset filename in the notebook:
+**Expected dataset filename in the notebook:**
 WA_Fn-UseC_-Telco-Customer-Churn - WA_Fn-UseC_-Telco-Customer-Churn.csv
 
 The dataset should be placed in the same working environment or the file path in the notebook should be updated. The notebook currently uses a Google Colab-style /content/ path.
-🧩 Features Used
+**🧩 Features Used**
 The model uses the following input features:
 - tenure
 - MonthlyCharges
@@ -26,7 +26,7 @@ Target variable: Churn
 - 🐼 Pandas
 - 🤖 Scikit-learn
 - 📓 Jupyter Notebook / Google Colab
-🔄 Project Workflow
+**🔄 Project Workflow**
 1. Import the required Python libraries.
 2. Load the Telco Customer Churn CSV dataset.
 3. Select the input features and target variable.
@@ -38,7 +38,7 @@ Target variable: Churn
 9. Train a Logistic Regression model.
 10. Predict churn for the test dataset.
 11. Evaluate the model using accuracy and a confusion matrix.
-📈 Model Performance
+**📈 Model Performance**
 The notebook reports the following results:
 - Accuracy: 80.98%
 - Confusion matrix:
@@ -49,7 +49,7 @@ For scikit-learn's confusion matrix, rows represent actual classes and columns r
 - ⚠️ 99 non-churn customers were incorrectly predicted as churn.
 - ⚠️ 169 churn customers were incorrectly predicted as non-churn.
 - ✅ 204 customers were correctly predicted as churn.
-▶️ How to Run
+**▶️ How to Run**
 1. Download or clone this project.
 2. Make sure Python and Jupyter Notebook are installed, or open the notebook in Google Colab.
 3. Install the required libraries if they are not already available:
